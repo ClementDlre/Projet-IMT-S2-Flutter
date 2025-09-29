@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "477938581690",
+    "project_id": "chti-face-bouc-1b5da",
+    "storage_bucket": "chti-face-bouc-1b5da.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:477938581690:android:0cb3d322acba151ea8c283",
+        "android_client_info": {
+          "package_name": "com.example.chti_face_bouc"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA3B_AKnXK5_lcaMNuAWdhPd3StI-P4sYs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
